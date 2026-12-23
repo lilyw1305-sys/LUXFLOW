@@ -1,0 +1,89 @@
+{
+  "default_provider": "deepseek",
+  "providers": [
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "base_url": "https://api.deepseek.com",
+      "model": "deepseek-flash",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "stream_usage": true,
+      "replay_fields": [
+        "reasoning_content"
+      ],
+      "extra_body": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high"
+      }
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI / ChatGPT",
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-5.4-mini",
+      "api_key_env": "OPENAI_API_KEY",
+      "token_parameter": "max_completion_tokens",
+      "stream_usage": true
+    },
+    {
+      "id": "codex-cli",
+      "name": "Codex CLI",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "max"
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "model": "gemini-4-hydrogen",
+      "api_key_env": "GEMINI_API_KEY",
+      "json_mode": false,
+      "replay_fields": [
+        "extra_content"
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "base_url": "https://api.anthropic.com/v1",
+      "model": "claude-sonnet-4-6",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "json_mode": false,
+      "stream_usage": true
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen / 通义千问",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "model": "qwen-plus",
+      "api_key_env": "DASHSCOPE_API_KEY",
+      "extra_body": {
+        "enable_thinking": false
+      }
+    },
+    {
+      "id": "glm",
+      "name": "GLM / 智谱",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "model": "glm-5.4",
+      "api_key_env": "ZHIPU_API_KEY",
+      "json_mode": false,
+      "replay_fields": [
+        "reasoning_content"
+      ]
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi / 月之暗面",
+      "base_url": "https://api.moonshot.cn/v1",
+      "model": "kimi-k3.1-pro",
+      "api_key_env": "MOONSHOT_API_KEY",
+      "json_mode": false,
+      "replay_fields": [
+        "reasoning_content"
+      ]
+    }
+  ]
+}
